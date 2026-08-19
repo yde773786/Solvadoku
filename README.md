@@ -1,10 +1,12 @@
+
+
 # Solvadoku
 
 <p align="center">
   <img src="https://github.com/yde773786/Solvadoku/blob/master/ic_launcher-playstore.png" alt="Solvadoku-logo" width="360px" height="360px"/>
 </p>
 
-An Android application that solves and provides steps on how a Sudoku puzzle was solved.
+An Android application that solves and provides steps on how a Sudoku puzzle was solved. It also supports pencil marks for showing candidate numbers in a cell.
 
 Solvadoku uses a wide range of strategies to solve any puzzle you throw at it. Our Partial Solve feature gives you the freedom to choose any combination of strategies and Solvadoku will attempt to solve as much of the puzzle as possible using only the chosen algorithms.
 
